@@ -60,5 +60,5 @@ nga tshos rngon pa byed bzhin yod/
 ### Gan'aLund_Estate_Skyfall
 ***དགེ་ལོ་ནི་ཕུས་ཆི་ཨ་ཞེས་བྱ་བའི་མིང་ཡིན། ང་ཚོས་རྔོན་པ་བྱེད་བཞིན་ཡོད***།
 
-
+'퀸덤 퍼즐'
 
