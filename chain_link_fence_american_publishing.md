@@ -1,6 +1,6 @@
 # Magi/(ji) connundrum w/ koopdaga on th ematter of oracle: San *J -"boost, bump and stomp"
 
-'''#   bridge. This exercises the SAME connect -> pubkey-header -> handshake ->
+<code>#   bridge. This exercises the SAME connect -> pubkey-header -> handshake ->
 #   bridge path as the interactive shell, minus the TTY:
 #     colab new -> substrate check (sshd up) -> `ssh root@... "whoami"` over the
 #     bridge -> assert it ran as root on the runtime -> RSA-key rejection ->
@@ -35,5 +35,4 @@ fi
 if ! printf '%s' "$A2_OUT" | grep -q "not found"; then
   echo "FAIL: expected a 'not found' message for an unknown session"
   fail=1
-fi
-'''
+fi</code>
