@@ -3,9 +3,7 @@
 ### Bone lightening -x un fauxfemme por le equin qi largo
 -
 
-'''
-\\/.$['{191},]
-'''
+<code>\\/.$['{191},]</code>
   
 - '''$chimanc'''
 
