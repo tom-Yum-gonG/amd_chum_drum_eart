@@ -51,3 +51,14 @@ Display
 
 '-farina -toro -jin -keliwa -keuliseucheon -podeu -waije -obe -deo'
 'https://www.imdb.com/list/ls080787259/'
+
+
+### skepta on fatherhood
+dge lo ni phus chi a zhes bya b'i ming yin/
+nga tshos rngon pa byed bzhin yod/
+
+### Gan'aLund_Estate_Skyfall
+***དགེ་ལོ་ནི་ཕུས་ཆི་ཨ་ཞེས་བྱ་བའི་མིང་ཡིན། ང་ཚོས་རྔོན་པ་བྱེད་བཞིན་ཡོད***།
+
+
+
