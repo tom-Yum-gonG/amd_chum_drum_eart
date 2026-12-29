@@ -4,8 +4,8 @@
 #   bridge path as the interactive shell, minus the TTY:
 #     colab new -> substrate check (sshd up) -> `ssh root@... "whoami"` over the
 #     bridge -> assert it ran as root on the runtime -> RSA-key rejection ->
-#     colab stop -> assert no orphan VM.
-</code>
+#     colab stop -> assert no orphan VM.</code>
+
 
 <code>
 # Do not `set -e`: we capture failures explicitly so cleanup always runs.
