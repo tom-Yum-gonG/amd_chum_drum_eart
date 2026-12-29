@@ -1,6 +1,6 @@
 # Magi/(ji) connundrum w/ koopdaga on th ematter of oracle: San *J -"boost, bump and stomp"
 
-<code>#   bridge. This exercises the SAME connect -> pubkey-header -> handshake ->
+<code> #   bridge. This exercises the SAME connect -> pubkey-header -> handshake ->
 #   bridge path as the interactive shell, minus the TTY:
 #     colab new -> substrate check (sshd up) -> `ssh root@... "whoami"` over the
 #     bridge -> assert it ran as root on the runtime -> RSA-key rejection ->
