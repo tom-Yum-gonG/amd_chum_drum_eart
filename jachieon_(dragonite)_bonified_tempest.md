@@ -6,17 +6,39 @@
 <code>
   \\/.$['{191},]</code>
   
-- '''$chimanc'''
+-
 
-- '''$ccatequi'''
+<code>
+$chimanc
 
-- '''$ppyeo | pogpung | bonpipaideu | tempeodeu | taimleol | bona -x pes'''
+-
 
-- '''\\/.$['{15_000},]'''
+<code>
+  $ccatequi
 
-- '''\\/.$['{348},] | df-aux-primeprint | head'''
+-
 
-- - '''\\/.$['{380},] | df-aux-primeprint | head'''
-  - '''$kbe3 -ksci matchmach -xft [Omnes_fideles, Martyrum_sacrichoros]'''
+<code>
+  $ppyeo | pogpung | bonpipaideu | tempeodeu | taimleol | bona -x pes
 
-- '''$Welcome_Home -Cho -c 4P'''
+-
+
+<code> 
+  \\/.$['{15_000},]
+
+-
+
+<code>
+  \\/.$['{348},] | df-aux-primeprint | head
+
+- -
+  <code>
+    \\/.$['{380},] | df-aux-primeprint | head
+  -
+  <code>
+     $kbe3 -ksci matchmach -xft [Omnes_fideles, Martyrum_sacrichoros]
+
+-
+
+<code>
+  $Welcome_Home -Cho -c 4P
